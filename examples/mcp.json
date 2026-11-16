@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "theharvester-osint": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/theharvester-osint",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "example.com",
+  "sources": [
+    "crtsh",
+    "hackertarget",
+    "rapiddns",
+    "certspotter"
+  ]
+}
