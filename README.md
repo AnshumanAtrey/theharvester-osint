@@ -1,8 +1,9 @@
-# theHarvester Cloud - Email & Subdomain Finder
+# Email & Subdomain Finder - theHarvester OSINT | 54 Sources
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/theharvester-osint) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Email%20%26%20Subdomain%20Finder&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Ftheharvester-osint) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
 This repo is the public home of the [Email & Subdomain Finder - theHarvester OSINT | 54 Sources](https://apify.com/anshumanatrey/theharvester-osint) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/theharvester-osint` (asks for your Apify API token).
 
 Find the emails and subdomains tied to any domain. We harvest emails, subdomains, IPs, URLs and ASNs from 54+ public sources in one call - cloud-hosted theHarvester, no install.
 

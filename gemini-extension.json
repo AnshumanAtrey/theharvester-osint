@@ -1,0 +1,21 @@
+{
+  "name": "theharvester-osint",
+  "version": "1.1.0",
+  "description": "Find the emails and subdomains behind any domain: cloud theHarvester reads 54+ sources (crt.sh, Shodan, Hunter) for emails, hosts, IPs and ASNs.",
+  "mcpServers": {
+    "theharvester-osint": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/theharvester-osint",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
