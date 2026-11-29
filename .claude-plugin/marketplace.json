@@ -1,0 +1,14 @@
+{
+  "name": "theharvester-osint",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "theharvester-osint",
+      "source": "./",
+      "description": "Find the emails and subdomains behind any domain: cloud theHarvester reads 54+ sources (crt.sh, Shodan, Hunter) for emails, hosts, IPs and ASNs."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "theharvester-osint": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/theharvester-osint"
+    }
+  }
+}
