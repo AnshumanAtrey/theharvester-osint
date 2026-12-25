@@ -8,7 +8,7 @@
     {
       "name": "theharvester-osint",
       "source": "./",
-      "description": "Find the emails and subdomains behind any domain: cloud theHarvester reads 54+ sources (crt.sh, Shodan, Hunter) for emails, hosts, IPs and ASNs."
+      "description": "Find the subdomains, IPs and emails behind any domain: theHarvester in the cloud reads 69 sources (crt.sh, Shodan, Hunter) and marks which are live."
     }
   ]
 }

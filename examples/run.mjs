@@ -1,4 +1,4 @@
-// Run Email & Subdomain Finder - theHarvester OSINT | 54 Sources on Apify and print each dataset row as JSON.
+// Run Email & Subdomain Finder - theHarvester OSINT | 69 Sources on Apify and print each dataset row as JSON.
 //   npm install apify-client
 //   APIFY_TOKEN=... node run.mjs
 import { readFileSync } from 'node:fs';

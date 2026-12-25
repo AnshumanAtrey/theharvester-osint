@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run Email & Subdomain Finder - theHarvester OSINT | 54 Sources on Apify and print the dataset rows as JSON.
+# Run Email & Subdomain Finder - theHarvester OSINT | 69 Sources on Apify and print the dataset rows as JSON.
 # Needs an Apify API token: https://console.apify.com/settings/integrations
 #   APIFY_TOKEN=... ./run.sh [input.json]
 set -euo pipefail

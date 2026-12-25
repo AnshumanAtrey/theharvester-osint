@@ -1,7 +1,7 @@
 {
   "name": "theharvester-osint",
-  "displayName": "Email & Subdomain Finder - theHarvester OSINT | 54 Sources",
-  "description": "Find the emails and subdomains behind any domain: cloud theHarvester reads 54+ sources (crt.sh, Shodan, Hunter) for emails, hosts, IPs and ASNs.",
+  "displayName": "Email & Subdomain Finder - theHarvester OSINT | 69 Sources",
+  "description": "Find the subdomains, IPs and emails behind any domain: theHarvester in the cloud reads 69 sources (crt.sh, Shodan, Hunter) and marks which are live.",
   "version": "1.1.0",
   "author": {
     "name": "Anshuman Atrey",

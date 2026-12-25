@@ -1,5 +1,29 @@
 # Changelog
 
+## [1.1.40] - 2026-12-25
+
+### Changed
+- theHarvester 5.0.0, from its repository (4.11.1 before): 69 sources instead of 54, each with its own time cap. The Actor now calls theHarvester's own `start()`, the way its REST server does, and turns its result records into rows, instead of running its command line and reading the printed output. `src/th_entry.py`, the patch for hung sources, is gone: upstream fixed that itself.
+- Default sources: crt.name joins crt.sh, HackerTarget, RapidDNS and CertSpotter. It reads the same certificate logs as crt.sh, which is often down.
+- All rows are saved in one go. Saving them one by one took about half of a long run, and such runs hit their time limit.
+- Memory is capped at 4 GB. Runs started with 16 GB never used more than 351 MB; a larger setting in a saved input or task now runs with 4 GB.
+- The example is hackerone.com (about 50 rows) instead of example.com (up to 503 rows).
+
+### Added
+- Only live subdomains (`onlyLive`): deliver, and charge for, only the subdomains that answer in DNS.
+- Every row names the sources that listed it (`sources`) and theHarvester's own checks that saw it (`actions`). The summary says how each source did (`sourceStatus`).
+- Every option of theHarvester 5: `resolveHosts`, `noHosts`, `dnsRecursiveDepth`, `routeviews`, `vhost` and its limits, `sourceWorkers`, `dnsResolvers`, `apiPaths`, `proxies`, `verbose`, and group words in `sources` (emails, subdomains, all...).
+- `report.jsonl`, theHarvester's full record of the run, free in the key-value store.
+
+### Fixed
+- Results that prove nothing are no longer charged. When a website answers to any made-up name or path, DNS brute force "found" about 5,000 subdomains and the endpoint scan about 900 pages; the run now tests for that with a name nobody has and leaves those guesses in `report.jsonl`. Subdomains without a sign of takeover risk are left out the same way.
+- A run that Apify moves to another machine starts over, and no longer saves (and charges) rows it had already saved.
+- API-scan results are rows (`url`); before, they were only in the console output.
+
+### Removed
+- `dnsServer` and `dnsResolve` became `dnsResolvers` (older saved values still work), `wordlist` became `apiPaths`, `useProxies` became `proxies`. Censys now takes `censysToken` and `censysOrganizationId`, as Censys itself changed.
+- The summary row's `cmd`, `error` and `exitCode`: a search that cannot run now fails the run, at no charge.
+
 ## [1.1.27] - 2026-11-14
 
 ### Changed
